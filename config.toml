@@ -1,0 +1,8 @@
+# Nono Lens: extra lines on the soldier tooltip. Defaults also in script_nonoLens.lua (DEFAULTS): keep them in step.
+name = "Nono Lens"
+
+options = [
+  { id = "coverIndicator",  label = "Cover value",        type = "checkbox", default = true, description = "Show the cover a soldier stands in on his tooltip" },
+  { id = "coverFixCompare", label = "Cover fix check",    type = "checkbox", default = false, description = "In overlapping cover, also show the lower cover the game used before the fix" },
+  { id = "camNetIndicator", label = "Cam net state",      type = "checkbox", default = true, description = "Show when a cam net keeps a soldier out of the 6-man count" },
+]
