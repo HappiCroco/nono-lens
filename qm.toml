@@ -1,12 +1,12 @@
 # nonoLens: extra lines on the soldier tooltip (cover value, cover fix check, cam net state).
 # Split out of happiTweaks on 2026-12-08; needs no other mod. See script_nonoLens.lua.
 [manifest]
-version = "1.0.0"
+version = "1.0.1"
 priority = 4
 
 [publish]
 repository = "HappiCroco/nono-lens"
-asset = "nonoLens.zip"
+asset = "nono-lens.zip"
 summary = "More on the soldier tooltip: the cover he stands in and whether a cam net hides him."
 channel = "stable"
 

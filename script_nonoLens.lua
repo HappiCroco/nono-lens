@@ -16,7 +16,7 @@
 -- =========================================================
 nonoLens = nonoLens or {}
 local NL = nonoLens
-local MOD = "nonoLens"
+local MOD = "nono-lens" -- the mod id (registry ids are lowercase); the Lua global stays nonoLens
 
 -- Used when QuarterMaster has no saved value yet. Keep in step with config.toml.
 -- coverFixCompare is off: the FIX line is a check for the curious, not for every player (owner, 2026-12-08).

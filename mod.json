@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "id": "nonoLens",
+  "id": "nono-lens",
   "name": "Nono Lens",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "More on the soldier tooltip: the cover he stands in, whether a cam net hides him from the 6-man count, and (optional) what the game would roll without HappiCroco's Fixes' cover fix. Needs no other mod.",
   "category": "UI",
   "tags": ["hud", "tooltip", "cover", "classic"],
@@ -10,10 +10,10 @@
     "HappiCroco"
   ],
   "homepage": "https://github.com/HappiCroco/nono-lens",
-  "update_keys": ["GitHub:HappiCroco/nono-lens#nonoLens.zip"],
+  "update_keys": ["GitHub:HappiCroco/nono-lens#nono-lens.zip"],
   "enabled": true,
   "relationships": {
-    "load_after": ["happiTweaks", "happiFixes"]
+    "load_after": ["happiTweaks", "happi-fixes"]
   },
   "load_priority": 4,
   "entry_patch": "qm.toml"

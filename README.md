@@ -19,4 +19,4 @@ snipers ignore cover.
 ## Install
 
 In the QuarterMaster launcher: Mods > Browse, find Nono Lens, install it and tick it in your profile.
-Or download `nonoLens.zip` from the latest release and unpack it into your mods folder.
+Or download `nono-lens.zip` from the latest release and unpack it into your mods folder.
